@@ -24,7 +24,7 @@ A curated portfolio of coursework and practical projects covering manual QA, tes
 ## Featured Practical Projects
 
 - [ProtoShop Form Practice — QA Management & Functional Testing](ProtoShop_Form_Practice/): 48 test cases across 10 functional and 6 non-functional requirements, Jira traceability and 16 documented defects.
-- [BolunBD — Postman API & Web Security Testing](BolunBD_API_Testing/): black-box HTTP/API testing, response-header review, routing, data-integrity checks and negative endpoint validation.
+- [BolunBD — Postman API & Web Security Testing](https://github.com/jobaelhaquearif/BolunBD-SQA-Assignment): black-box HTTP/API testing, response-header review, routing, data-integrity checks and negative endpoint validation.
 - [Playwright POM — Sauce Demo](https://github.com/jobaelhaquearif/Playwright_POM_CLI_MD_JOBAEL_HAQUE): data-driven login automation using JavaScript, Playwright Test and Page Object Model.
 - [Demo Web Shop — Playwright & API Automation](https://github.com/jobaelhaquearif/DemoWebShop-Playwright-API-Automation): UI automation scenarios using POM plus a JSONPlaceholder Postman/Newman collection.
 - [Testing Types — Sauce Demo](Testing_Types/): functional/non-functional, smoke, sanity, regression and exploratory testing.
