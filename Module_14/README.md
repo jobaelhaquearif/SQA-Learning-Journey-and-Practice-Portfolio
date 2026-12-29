@@ -30,6 +30,10 @@ The work covers five Jira stories under a common Epic:
 
 The test set includes positive, negative, boundary, validation and regression coverage. Test-type categories overlap, so their counts are not additive.
 
+## Screenshot Evidence
+
+The complete screenshot index is available in the [Evidence folder](./Evidence/README.md), including Jira/Trello management views and execution evidence for Registration, Login/Logout, Practice Form, Web Tables, and Alerts & Frames.
+
 ## Defect Management
 
 | Bug ID | Summary | Severity / Priority | Status in submitted report |
