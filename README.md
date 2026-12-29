@@ -26,7 +26,9 @@ A curated portfolio of coursework and hands-on projects covering manual QA, test
 ## Featured Automation Projects
 
 - [Playwright POM — Sauce Demo](https://github.com/jobaelhaquearif/Playwright_POM_CLI_MD_JOBAEL_HAQUE): data-driven login automation using JavaScript, Playwright Test and Page Object Model.
+- [Playwright POM — Sauce Demo](https://github.com/jobaelhaquearif/Playwright_POM_CLI_MD_JOBAEL_HAQUE): data-driven login automation using Page Object Model.
 - [Demo Web Shop — Playwright & API Automation](https://github.com/jobaelhaquearif/DemoWebShop-Playwright-API-Automation): three UI scenarios using POM plus a JSONPlaceholder Postman/Newman collection.
+- [Testing Types — Sauce Demo](Testing_Types/): functional/non-functional, smoke, sanity, regression and exploratory testing.
 - [BolunBD — SQA Assignment](https://github.com/jobaelhaquearif/BolunBD-SQA-Assignment): additional API testing practice.
 
 ## QA Management & Reporting
