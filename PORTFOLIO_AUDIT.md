@@ -17,7 +17,7 @@ This note records how the supplied coursework and project archives were organize
 | Module 13 PDF and DOCX | Treat as one deliverable | Same assignment in two formats |
 | Module 14 | Retain existing Jira + Trello project | Already documented |
 | ProtoShop Form Practice report and three screenshots | Add a separate project summary | 48-case SRS-driven functional/NFR test effort |
-| BolunBD report and Postman evidence ZIP | Add a separate API/security testing project | Distinct live-site HTTP/API test scope |
+| BolunBD report and Postman evidence ZIP | Consolidate under the existing BolunBD-SQA-Assignment repository | Avoid a duplicate project folder; update the existing README and evidence notes instead |
 
 ## Important scope boundaries
 
@@ -31,7 +31,7 @@ This note records how the supplied coursework and project archives were organize
 - The old and current Demo Web Shop ZIPs were compared. The old archive contains generated dependencies/reports and several zero-byte code/data files; the newer archive contains populated test/page-object files, package configuration, test data and a README. The newer archive is the preferred source.
 - The Playwright one-page GitHub-link PDF is a pointer to the full Module 09 report and is not indexed as a separate project.
 - The Module 13 PDF and DOCX are two formats of the same assignment, not two projects.
-- The BolunBD evidence archive contains 68 PNG files, with one exact byte-identical duplicate. Raw screenshots are withheld from public upload until possible tokens and sensitive request data are reviewed and redacted.
+- The BolunBD evidence archive contains 68 PNG files, with one exact byte-identical duplicate. The existing BolunBD repository already contains the report and raw archive; its README now warns that screenshots and the original report need privacy review before public portfolio use.
 
 ## Verification status
 
