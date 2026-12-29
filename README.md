@@ -1,6 +1,6 @@
-# AI-Driven Software Quality Assurance Portfolio
+# SQA Learning Journey & Practice Portfolio
 
-A curated portfolio of coursework and practical projects covering manual QA, test design, API testing, UI automation, test management and AI-assisted quality engineering.
+A structured learning journey showcasing practical work in software quality assurance, manual testing, API validation, UI automation, test management and quality engineering.
 
 **Maintainer:** MD Jobael Haque  
 **Learning track:** AI-Driven SQA — Manual & Automation Testing (OSTAD)
