@@ -47,6 +47,16 @@ JavaScript · Node.js · Playwright · Selenium WebDriver · Postman · Newman �
 - Historical PASS counts are attributed to the submitted report. They are not claims of fresh execution unless a current run is explicitly documented.
 - Raw screenshots containing authentication headers, tokens or personal information must be reviewed and redacted before public publication.
 
+## Related Projects
+
+- [Demo Web Shop — Playwright & API Automation](https://github.com/jobaelhaquearif/DemoWebShop-Playwright-API-Automation)
+- [Playwright POM CLI Practice](https://github.com/jobaelhaquearif/Playwright_POM_CLI_MD_JOBAEL_HAQUE)
+- [BolunBD — Postman API & Web Security Testing](https://github.com/jobaelhaquearif/BolunBD-SQA-Assignment)
+- [Fintech Core Reconciliation & SQA Platform](https://github.com/jobaelhaquearif/Fintech-Core-Recon-and-SQA-Platform)
+- [CMS vs Back Office Reconciliation](https://github.com/jobaelhaquearif/cms-backoffice-reconciliation) — fork attribution retained.
+- [Fintech Operations Checklist](https://github.com/jobaelhaquearif/Fintech-Ops-Checklist)
+- [Procedural Neon Creature — Canvas Animation](https://github.com/jobaelhaquearif/canvas-animations)
+
 ## Maintainer
 
 **MD Jobael Haque** · [GitHub Profile](https://github.com/jobaelhaquearif)
