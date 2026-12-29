@@ -1,28 +1,49 @@
-# AI-SQA-Assignments
+# AI-Driven Software Quality Assurance Portfolio
 
-A collection of assignments completed for the **AI Driven SQA — Manual & Automation Testing** course at OSTAD.
+A structured collection of coursework, practical exercises, and project deliverables completed during the **AI-Driven SQA — Manual & Automation Testing** programme at OSTAD.
 
-## Modules
+## Learning Areas
 
-| Module | Topic |
+- Software Development Life Cycle (SDLC) and Software Testing Life Cycle (STLC)
+- Manual testing fundamentals, test design, and test documentation
+- JavaScript and Node.js fundamentals
+- Git, GitHub, and AI-assisted development workflows
+- API testing and test automation (see dedicated project repositories)
+
+## Course Modules
+
+| Module | Focus |
 |---|---|
-| Module 01 | Introduction to AI-Driven SQA |
-| Module 02 | Software Development Life Cycle (SDLC) in the Age of AI |
-| Module 03 | Software Testing Life Cycle (STLC) with AI |
-| Module 04 | JavaScript + Node.js Practice |
-| Module 05 | Claude Code + JavaScript Problem Solving |
-| Module 06 | Version Control with Git & AI Workflows |
+| 01 | Introduction to AI-Driven SQA |
+| 02 | SDLC in the Age of AI |
+| 03 | STLC with AI |
+| 04 | JavaScript and Node.js Practice |
+| 05 | AI-Assisted JavaScript Problem Solving |
+| 06 | Version Control with Git and AI Workflows |
 
-## Student
-
-**Name:** MD Jobael Haque (Arif)  
-**ID:** 01675979838  
-**Batch:** 21
+See each module folder for its own materials and README.
 
 ## Repository Structure
 
-Each module is maintained in its own folder with a dedicated README.md file.
+```text
+.
+├── Module_01/
+├── Module_02/
+├── Module_03/
+├── Module_04/
+├── Module_05/
+├── Module_06/
+└── README.md
+```
 
-## Purpose
+## About
 
-This repository contains the coursework and demonstrates the use of Git for version control, incremental commits, and GitHub-based project management.
+Maintained by **MD Jobael Haque** as a learning record and practical SQA portfolio.
+
+> This repository is for educational and portfolio purposes. Do not upload credentials, access tokens, personal identifiers, or confidential employer/customer information.
+
+## Related Work
+
+- [Demo Web Shop — Playwright & API Automation](https://github.com/jobaelhaquearif/DemoWebShop-Playwright-API-Automation)
+- [BolunBD — SQA Assignment](https://github.com/jobaelhaquearif/BolunBD-SQA-Assignment)
+- [Playwright POM CLI Practice](https://github.com/jobaelhaquearif/Playwright_POM_CLI_MD_JOBAEL_HAQUE)
