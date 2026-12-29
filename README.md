@@ -1,6 +1,6 @@
 # AI-Driven Software Quality Assurance Portfolio
 
-A curated portfolio of coursework and hands-on projects covering manual QA, test design, API testing, UI automation, test management, and AI-assisted quality engineering.
+A curated portfolio of coursework and practical projects covering manual QA, test design, API testing, UI automation, test management and AI-assisted quality engineering.
 
 **Maintainer:** MD Jobael Haque  
 **Learning track:** AI-Driven SQA — Manual & Automation Testing (OSTAD)
@@ -21,20 +21,18 @@ A curated portfolio of coursework and hands-on projects covering manual QA, test
 | Module 13 | Jira bug tracking and Scrum sprint setup | [Module 13](Module_13/) |
 | Module 14 | Jira + Trello QA management and execution | [Module 14](Module_14/) |
 
-> Modules 10 and 11 were not included in the materials reviewed for this portfolio update. They are intentionally not described or fabricated.
+## Featured Practical Projects
 
-## Featured Automation Projects
-
+- [ProtoShop Form Practice — QA Management & Functional Testing](ProtoShop_Form_Practice/): 48 test cases across 10 functional and 6 non-functional requirements, Jira traceability and 16 documented defects.
+- [BolunBD — Postman API & Web Security Testing](BolunBD_API_Testing/): black-box HTTP/API testing, response-header review, routing, data-integrity checks and negative endpoint validation.
 - [Playwright POM — Sauce Demo](https://github.com/jobaelhaquearif/Playwright_POM_CLI_MD_JOBAEL_HAQUE): data-driven login automation using JavaScript, Playwright Test and Page Object Model.
-- [Playwright POM — Sauce Demo](https://github.com/jobaelhaquearif/Playwright_POM_CLI_MD_JOBAEL_HAQUE): data-driven login automation using Page Object Model.
-- [Demo Web Shop — Playwright & API Automation](https://github.com/jobaelhaquearif/DemoWebShop-Playwright-API-Automation): three UI scenarios using POM plus a JSONPlaceholder Postman/Newman collection.
+- [Demo Web Shop — Playwright & API Automation](https://github.com/jobaelhaquearif/DemoWebShop-Playwright-API-Automation): UI automation scenarios using POM plus a JSONPlaceholder Postman/Newman collection.
 - [Testing Types — Sauce Demo](Testing_Types/): functional/non-functional, smoke, sanity, regression and exploratory testing.
-- [BolunBD — SQA Assignment](https://github.com/jobaelhaquearif/BolunBD-SQA-Assignment): additional API testing practice.
 
 ## QA Management & Reporting
 
 - [Module 14 — Jira + Trello](Module_14/): test planning, execution tracking, requirement traceability, defect documentation, evidence indexing and release-readiness assessment.
-- [Module 13 — Jira Bug Tracking](Module_13/): one documented UI defect, Scrum sprint setup and Jira evidence.
+- [Module 13 — Jira Bug Tracking](Module_13/): UI defect reporting and Scrum sprint setup.
 - [Module 12 — Regression & Exploratory Testing](Module_12/): risk-based testing strategy and exploratory test design.
 
 ## Technology Areas
@@ -43,11 +41,14 @@ JavaScript · Node.js · Playwright · Selenium WebDriver · Postman · Newman �
 
 ## Portfolio Quality & Privacy
 
-- Coursework summaries are separated from dedicated automation repositories to avoid unnecessary duplication.
-- Generated folders such as `node_modules/`, browser caches, and transient reports should not be committed.
-- Personal identifiers, credentials, tokens, private customer data, and employer-confidential information must be removed from public materials.
-- Execution status is reported only where supported by the submitted report or verified run evidence. A report's historical PASS status is not a claim that the current code was rerun in this environment.
+- Coursework summaries are separated from dedicated automation repositories to reduce unnecessary duplication.
+- Generated folders such as `node_modules/`, browser caches and transient reports should not be committed.
+- Personal identifiers, credentials, tokens, private customer data and employer-confidential information must be removed from public materials.
+- Historical PASS counts are attributed to the submitted report. They are not claims of fresh execution unless a current run is explicitly documented.
+- Raw screenshots containing authentication headers, tokens or personal information must be reviewed and redacted before public publication.
 
 ## Maintainer
 
 **MD Jobael Haque** · [GitHub Profile](https://github.com/jobaelhaquearif)
+
+> Modules 10 and 11 were not present in the materials reviewed for this update and are intentionally not fabricated.
