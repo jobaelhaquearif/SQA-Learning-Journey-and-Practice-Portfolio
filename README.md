@@ -1,52 +1,51 @@
 # AI-Driven Software Quality Assurance Portfolio
 
-A structured collection of coursework, practical exercises, and project deliverables completed during the **AI-Driven SQA — Manual & Automation Testing** programme at OSTAD.
+A curated portfolio of coursework and hands-on projects covering manual QA, test design, API testing, UI automation, test management, and AI-assisted quality engineering.
 
-## Learning Areas
+**Maintainer:** MD Jobael Haque  
+**Learning track:** AI-Driven SQA — Manual & Automation Testing (OSTAD)
 
-- Software Development Life Cycle (SDLC) and Software Testing Life Cycle (STLC)
-- Manual testing fundamentals, test design, and test documentation
-- JavaScript and Node.js fundamentals
-- Git, GitHub, and AI-assisted development workflows
-- API testing and test automation (see dedicated project repositories)
+## Portfolio Map
 
-## Course Modules
+| Module / Project | Focus | Repository location |
+|---|---|---|
+| Module 01 | SQA fundamentals and QA/QC/testing concepts | [Module 01](Module_01/) |
+| Module 02 | SDLC in the age of AI | [Module 02](Module_02/) |
+| Module 03 | STLC and test planning | [Module 03](Module_03/) |
+| Module 04 | JavaScript and Node.js fundamentals | [Module 04](Module_04/) |
+| Module 05 | AI-assisted JavaScript problem solving | [Module 05](Module_05/) |
+| Module 06 | Git and AI workflows | [Module 06](Module_06/) |
+| Module 07 | REST API test design and Postman/Newman | [Module 07](Module_07/) |
+| Module 08 | Selenium UI automation with JavaScript | [Module 08](Module_08/) |
+| Module 12 | Smoke, sanity, regression and exploratory testing | [Module 12](Module_12/) |
+| Module 13 | Jira bug tracking and Scrum sprint setup | [Module 13](Module_13/) |
+| Module 14 | Jira + Trello QA management and execution | [Module 14](Module_14/) |
 
-| Module | Focus |
-|---|---|
-| 01 | Introduction to AI-Driven SQA |
-| 02 | SDLC in the Age of AI |
-| 03 | STLC with AI |
-| 04 | JavaScript and Node.js Practice |
-| 05 | AI-Assisted JavaScript Problem Solving |
-| 06 | Version Control with Git and AI Workflows |
-| 14 | QA Management — Jira + Trello (test planning, execution, traceability, defect tracking) |
+> Modules 10 and 11 were not included in the materials reviewed for this portfolio update. They are intentionally not described or fabricated.
 
-See each module folder for its own materials and README.
+## Featured Automation Projects
 
-## Repository Structure
+- [Playwright POM — Sauce Demo](https://github.com/jobaelhaquearif/Playwright_POM_CLI_MD_JOBAEL_HAQUE): data-driven login automation using JavaScript, Playwright Test and Page Object Model.
+- [Demo Web Shop — Playwright & API Automation](https://github.com/jobaelhaquearif/DemoWebShop-Playwright-API-Automation): three UI scenarios using POM plus a JSONPlaceholder Postman/Newman collection.
+- [BolunBD — SQA Assignment](https://github.com/jobaelhaquearif/BolunBD-SQA-Assignment): additional API testing practice.
 
-```text
-.
-├── Module_01/
-├── Module_02/
-├── Module_03/
-├── Module_04/
-├── Module_05/
-├── Module_06/
-├── Module_14/
-└── README.md
-```
+## QA Management & Reporting
 
-## About
+- [Module 14 — Jira + Trello](Module_14/): test planning, execution tracking, requirement traceability, defect documentation, evidence indexing and release-readiness assessment.
+- [Module 13 — Jira Bug Tracking](Module_13/): one documented UI defect, Scrum sprint setup and Jira evidence.
+- [Module 12 — Regression & Exploratory Testing](Module_12/): risk-based testing strategy and exploratory test design.
 
-Maintained by **MD Jobael Haque** as a learning record and practical SQA portfolio.
+## Technology Areas
 
-> This repository is for educational and portfolio purposes. Do not upload credentials, access tokens, personal identifiers, or confidential employer/customer information.
+JavaScript · Node.js · Playwright · Selenium WebDriver · Postman · Newman · Jira · Trello · Git · GitHub · Allure
 
-## Related Work
+## Portfolio Quality & Privacy
 
-- [Demo Web Shop — Playwright & API Automation](https://github.com/jobaelhaquearif/DemoWebShop-Playwright-API-Automation)
-- [Module 14 — QA Management with Jira + Trello](https://github.com/jobaelhaquearif/AI-SQA-Assignments/tree/main/Module_14)
-- [BolunBD — SQA Assignment](https://github.com/jobaelhaquearif/BolunBD-SQA-Assignment)
-- [Playwright POM CLI Practice](https://github.com/jobaelhaquearif/Playwright_POM_CLI_MD_JOBAEL_HAQUE)
+- Coursework summaries are separated from dedicated automation repositories to avoid unnecessary duplication.
+- Generated folders such as `node_modules/`, browser caches, and transient reports should not be committed.
+- Personal identifiers, credentials, tokens, private customer data, and employer-confidential information must be removed from public materials.
+- Execution status is reported only where supported by the submitted report or verified run evidence. A report's historical PASS status is not a claim that the current code was rerun in this environment.
+
+## Maintainer
+
+**MD Jobael Haque** · [GitHub Profile](https://github.com/jobaelhaquearif)
