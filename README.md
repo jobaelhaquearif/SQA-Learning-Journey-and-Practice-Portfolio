@@ -20,6 +20,7 @@ A structured collection of coursework, practical exercises, and project delivera
 | 04 | JavaScript and Node.js Practice |
 | 05 | AI-Assisted JavaScript Problem Solving |
 | 06 | Version Control with Git and AI Workflows |
+| 14 | QA Management — Jira + Trello (test planning, execution, traceability, defect tracking) |
 
 See each module folder for its own materials and README.
 
@@ -33,6 +34,7 @@ See each module folder for its own materials and README.
 ├── Module_04/
 ├── Module_05/
 ├── Module_06/
+├── Module_14/
 └── README.md
 ```
 
@@ -45,5 +47,6 @@ Maintained by **MD Jobael Haque** as a learning record and practical SQA portfol
 ## Related Work
 
 - [Demo Web Shop — Playwright & API Automation](https://github.com/jobaelhaquearif/DemoWebShop-Playwright-API-Automation)
+- [Module 14 — QA Management with Jira + Trello](https://github.com/jobaelhaquearif/AI-SQA-Assignments/tree/main/Module_14)
 - [BolunBD — SQA Assignment](https://github.com/jobaelhaquearif/BolunBD-SQA-Assignment)
 - [Playwright POM CLI Practice](https://github.com/jobaelhaquearif/Playwright_POM_CLI_MD_JOBAEL_HAQUE)
